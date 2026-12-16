@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AHBJ Soluções Financeira | Especialistas em Soluções Bancárias</title>
+  <meta name="description" content="Soluções bancárias estratégicas para expandir seu crédito e estruturar suas finanças. Time comercial premiado e atendimento exclusivo." />
+
+  <!-- Google Fonts: Montserrat & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Configuração Customizada Tailwind -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              bg: '#122318',
+              card: '#1D3525',
+              cardHover: '#24412E',
+              gold: '#C8A045',
+              goldLight: '#D4AF37',
+              text: '#F5F5F0',
+              muted: '#B8C2BA',
+              whatsapp: '#25D366',
+              whatsappDark: '#1EBE5D',
+            }
+          },
+          fontFamily: {
+            heading: ['Montserrat', 'sans-serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          boxShadow: {
+            'gold-glow': '0 0 25px rgba(200, 160, 69, 0.25)',
+            'gold-sm': '0 4px 20px rgba(200, 160, 69, 0.15)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #122318;
+      color: #F5F5F0;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, .font-heading {
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    /* Gradiente Dourado Metálico */
+    .text-gold-gradient {
+      background: linear-gradient(135deg, #E5C56B 0%, #C8A045 50%, #A67F2E 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .bg-gold-gradient {
+      background: linear-gradient(135deg, #D4AF37 0%, #C8A045 60%, #B38B32 100%);
+    }
+
+    .bg-gold-gradient:hover {
+      background: linear-gradient(135deg, #E0BD48 0%, #D4AF37 100%);
+    }
+
+    /* Textura sutil de fundo */
+    .hero-pattern {
+      background-image: radial-gradient(circle at 80% 20%, rgba(200, 160, 69, 0.12) 0%, transparent 45%),
+                        radial-gradient(circle at 15% 80%, rgba(29, 53, 37, 0.8) 0%, transparent 50%);
+    }
+
+    /* Animações suaves ao rolar (Scroll Reveal) */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: all 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Pulso do botão WhatsApp */
+    @keyframes pulse-ring {
+      0% { transform: scale(0.95); opacity: 0.7; }
+      70% { transform: scale(1.25); opacity: 0; }
+      100% { transform: scale(1.25); opacity: 0; }
+    }
+    .whatsapp-pulse::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: 9999px;
+      background-color: #25D366;
+      z-index: -1;
+      animation: pulse-ring 2.2s infinite;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-brand-gold selection:text-brand-bg">
+
+  <!-- ==================== NAVBAR ==================== -->
+  <header class="sticky top-0 z-40 bg-brand-bg/90 backdrop-blur-md border-b border-brand-gold/15">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between">
+      <!-- Logo / Marca -->
+      <a href="#" class="flex items-center gap-3 group">
+        <!-- Espaço para o Brasão/Logo oficial do cliente (44x44px) -->
+        <div class="w-11 h-11 rounded-full bg-brand-card border border-brand-gold/50 flex items-center justify-center overflow-hidden shadow-gold-sm shrink-0">
+          <!-- SUBSTITUA A TAG ABAIXO PELA IMAGEM DO BRASÃO DO INSTAGRAM:
+               <img src="logo-ahbj.png" alt="AHBJ Soluções Financeira" class="w-full h-full object-cover" /> -->
+          <div class="text-center leading-none">
+            <span class="block text-[9px] text-brand-gold tracking-widest">★★★</span>
+            <span class="font-heading font-extrabold text-brand-gold text-sm">III</span>
+          </div>
+        </div>
+        <div>
+          <span class="font-heading font-extrabold text-lg tracking-wide text-brand-text block leading-none">AHBJ</span>
+          <span class="text-[10px] uppercase tracking-[0.2em] text-brand-gold font-semibold">Soluções Financeira</span>
+        </div>
+      </a>
+
+      <!-- Links Desktop -->
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-brand-muted">
+        <a href="#beneficios" class="hover:text-brand-gold transition-colors">Soluções</a>
+        <a href="#resultados" class="hover:text-brand-gold transition-colors">Resultados</a>
+        <a href="#depoimentos" class="hover:text-brand-gold transition-colors">Depoimentos</a>
+        <a href="#contato" class="hover:text-brand-gold transition-colors">Contato</a>
+      </nav>
+
+      <!-- CTA Header -->
+      <a href="https://wa.me/5521999999999?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20falar%20com%20um%20especialista%20da%20AHBJ."
+         target="_blank"
+         rel="noopener noreferrer"
+         class="inline-flex items-center gap-2 bg-brand-card hover:bg-brand-gold hover:text-brand-bg text-brand-gold border border-brand-gold/40 text-xs sm:text-sm font-heading font-bold px-4 py-2.5 rounded-lg transition-all duration-300">
+        <i data-lucide="message-circle" class="w-4 h-4"></i>
+        <span>Atendimento</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <section class="relative hero-pattern pt-12 pb-20 lg:pt-20 lg:pb-28 border-b border-brand-gold/10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        
+        <!-- Coluna de Texto (7 cols) -->
+        <div class="lg:col-span-7 text-left reveal active">
+          <!-- Eyebrow / Selo Superior -->
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-card border border-brand-gold/30 mb-6">
+            <i data-lucide="award" class="w-4 h-4 text-brand-gold shrink-0"></i>
+            <span class="text-[11px] sm:text-xs font-heading font-bold tracking-wider uppercase text-brand-gold">
+              Time Comercial Premiado • Atendimento Exclusivo
+            </span>
+          </div>
+
+          <!-- Título Principal (H1) -->
+          <h1 class="text-3xl sm:text-4xl lg:text-[44px] font-extrabold leading-[1.15] tracking-tight text-brand-text mb-5">
+            Soluções bancárias estratégicas para <span class="text-gold-gradient">expandir seu crédito</span> e estruturar suas finanças.
+          </h1>
+
+          <!-- Subtítulo -->
+          <p class="text-base sm:text-lg text-brand-muted leading-relaxed mb-8 max-w-2xl">
+            Conte com especialistas para destravar oportunidades financeiras com agilidade, segurança e um atendimento sob medida para o seu perfil ou empresa.
+          </p>
+
+          <!-- Botão CTA Principal (WhatsApp) -->
+          <div class="flex flex-col sm:flex-row sm:items-center gap-4">
+            <a href="https://wa.me/5521999999999?text=Ol%C3%A1!%20Gostaria%20de%20falar%20com%20um%20especialista%20sobre%20expans%C3%A3o%20de%20cr%C3%A9dito%20e%20solu%C3%A7%C3%B5es%20banc%C3%A1rias."
+               target="_blank"
+               rel="noopener noreferrer"
+               class="bg-gold-gradient text-brand-bg font-heading font-extrabold text-sm sm:text-base uppercase tracking-wide px-7 py-4 rounded-xl shadow-gold-glow hover:-translate-y-0.5 transition-all duration-300 inline-flex items-center justify-center gap-3 text-center">
+              <i data-lucide="message-circle" class="w-5 h-5 stroke-[2.5]"></i>
+              <span>Falar com um especialista agora</span>
+            </a>
+          </div>
+
+          <!-- Microcopy -->
+          <p class="mt-3.5 text-xs sm:text-sm text-brand-muted/80 flex items-center gap-2">
+            <i data-lucide="shield-check" class="w-4 h-4 text-brand-gold shrink-0"></i>
+            <span>Análise rápida, sem burocracia e 100% personalizada.</span>
+          </p>
+        </div>
+
+        <!-- Coluna Visual / Espaço para Foto do Instagram (5 cols) -->
+        <div class="lg:col-span-5 reveal">
+          <div class="relative mx-auto max-w-md">
+            <!-- Moldura decorativa dourada -->
+            <div class="absolute -inset-2 rounded-2xl bg-gradient-to-tr from-brand-gold/30 via-transparent to-brand-gold/20 blur-sm"></div>
+            
+            <!-- CONTAINER DA FOTO PRINCIPAL (Proporção 4:5 - ideal para foto do feed do Instagram) -->
+            <div class="relative aspect-[4/5] w-full rounded-2xl bg-brand-card border-2 border-dashed border-brand-gold/50 overflow-hidden flex flex-col items-center justify-center p-6 text-center shadow-2xl group">
+              
+              <!-- INSTRUÇÃO PARA VOCÊ: Para colocar a foto real, remova a div de placeholder abaixo e descomente a tag <img> -->
+              <!-- <img src="foto-hero-ahbj.jpg" alt="Equipe AHBJ Soluções Financeira" class="w-full h-full object-cover" /> -->
+              
+              <div class="w-14 h-14 rounded-full bg-brand-bg/80 border border-brand-gold/40 flex items-center justify-center mb-4 text-brand-gold">
+                <i data-lucide="camera" class="w-7 h-7"></i>
+              </div>
+              <span class="font-heading font-bold text-sm uppercase tracking-wider text-brand-gold mb-1">
+                Espaço Foto Principal (4:5)
+              </span>
+              <p class="text-xs text-brand-muted max-w-xs">
+                Insira aqui a foto do fundador/equipe com o cartão ou traje social tirada do Instagram <strong class="text-brand-text">@ahbjfinance</strong>.
+              </p>
+
+              <!-- Badge flutuante sobre a foto -->
+              <div class="absolute bottom-4 left-4 right-4 bg-brand-bg/95 backdrop-blur-md border border-brand-gold/30 rounded-xl p-3.5 flex items-center gap-3 text-left">
+                <div class="w-10 h-10 rounded-lg bg-brand-gold/15 flex items-center justify-center text-brand-gold shrink-0">
+                  <i data-lucide="trending-up" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <p class="font-heading font-bold text-xs text-brand-text uppercase">Disciplina, Foco e Resultados</p>
+                  <p class="text-[11px] text-brand-muted">Especialistas em estruturação financeira</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== BENEFÍCIOS E SERVIÇOS ==================== -->
+  <section id="beneficios" class="py-20 lg:py-24 relative">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      
+      <!-- Cabeçalho da Seção -->
+      <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+        <span class="text-xs font-heading font-bold uppercase tracking-[0.2em] text-brand-gold block mb-3">
+          Nossas Soluções
+        </span>
+        <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-brand-text mb-4">
+          Por que escolher a <span class="text-gold-gradient">AHBJ Soluções Financeira?</span>
+        </h2>
+        <p class="text-brand-muted text-sm sm:text-base">
+          Unimos inteligência bancária e acompanhamento próximo para entregar resultados reais.
+        </p>
+      </div>
+
+      <!-- Grid de 4 Cards -->
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+        
+        <!-- Card 1 -->
+        <div class="reveal bg-brand-card hover:bg-brand-cardHover border border-brand-gold/20 hover:border-brand-gold/60 rounded-2xl p-6 transition-all duration-300 flex flex-col justify-between group">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-brand-bg border border-brand-gold/30 flex items-center justify-center text-brand-gold mb-5 group-hover:scale-105 transition-transform">
+              <i data-lucide="landmark" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-heading font-bold text-lg text-brand-text mb-3">
+              Expansão de Crédito Inteligente
+            </h3>
+            <p class="text-sm text-brand-muted leading-relaxed">
+              Analisamos o seu cenário atual para buscar as melhores linhas e condições do mercado, ampliando seu poder de compra e capital de giro com taxas competitivas.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-brand-gold/10 flex items-center text-xs font-heading font-bold text-brand-gold uppercase tracking-wider">
+            <span>Linhas estratégicas</span>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="reveal bg-brand-card hover:bg-brand-cardHover border border-brand-gold/20 hover:border-brand-gold/60 rounded-2xl p-6 transition-all duration-300 flex flex-col justify-between group">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-brand-bg border border-brand-gold/30 flex items-center justify-center text-brand-gold mb-5 group-hover:scale-105 transition-transform">
+              <i data-lucide="pie-chart" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-heading font-bold text-lg text-brand-text mb-3">
+              Estruturação e Organização Financeira
+            </h3>
+            <p class="text-sm text-brand-muted leading-relaxed">
+              Orientação estratégica para separar finanças, organizar fluxos e tomar decisões financeiras mais seguras e lucrativas no curto e longo prazo.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-brand-gold/10 flex items-center text-xs font-heading font-bold text-brand-gold uppercase tracking-wider">
+            <span>Gestão & Clareza</span>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="reveal bg-brand-card hover:bg-brand-cardHover border border-brand-gold/20 hover:border-brand-gold/60 rounded-2xl p-6 transition-all duration-300 flex flex-col justify-between group">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-brand-bg border border-brand-gold/30 flex items-center justify-center text-brand-gold mb-5 group-hover:scale-105 transition-transform">
+              <i data-lucide="crown" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-heading font-bold text-lg text-brand-text mb-3">
+              Atendimento Exclusivo e Consultivo
+            </h3>
+            <p class="text-sm text-brand-muted leading-relaxed">
+              Nada de respostas genéricas. Você é atendido diretamente por consultores especialistas que acompanham cada etapa do seu processo do início ao fim.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-brand-gold/10 flex items-center text-xs font-heading font-bold text-brand-gold uppercase tracking-wider">
+            <span>Suporte dedicado</span>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="reveal bg-brand-card hover:bg-brand-cardHover border border-brand-gold/20 hover:border-brand-gold/60 rounded-2xl p-6 transition-all duration-300 flex flex-col justify-between group">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-brand-bg border border-brand-gold/30 flex items-center justify-center text-brand-gold mb-5 group-hover:scale-105 transition-transform">
+              <i data-lucide="zap" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-heading font-bold text-lg text-brand-text mb-3">
+              Agilidade e Transparência Bancária
+            </h3>
+            <p class="text-sm text-brand-muted leading-relaxed">
+              Processos claros, sem letras miúdas, focados em resolver sua demanda financeira no menor tempo possível.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-brand-gold/10 flex items-center text-xs font-heading font-bold text-brand-gold uppercase tracking-wider">
+            <span>Sem burocracia</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- CTA Intermediário -->
+      <div class="text-center reveal">
+        <a href="https://wa.me/5521999999999?text=Ol%C3%A1!%20Quero%20solicitar%20minha%20an%C3%A1lise%20financeira%20com%20a%20AHBJ."
+           target="_blank"
+           rel="noopener noreferrer"
+           class="inline-flex items-center justify-center gap-3 bg-brand-card hover:bg-brand-gold text-brand-gold hover:text-brand-bg border-2 border-brand-gold font-heading font-extrabold text-sm uppercase tracking-wider px-8 py-4 rounded-xl transition-all duration-300 shadow-gold-sm">
+          <i data-lucide="check-circle-2" class="w-5 h-5"></i>
+          <span>Solicitar minha análise no WhatsApp</span>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== PROVA SOCIAL, NÚMEROS & GALERIA DO TIME ==================== -->
+  <section id="resultados" class="py-20 lg:py-24 bg-brand-card/50 border-y border-brand-gold/15">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      
+      <!-- Cabeçalho -->
+      <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+        <span class="text-xs font-heading font-bold uppercase tracking-[0.2em] text-brand-gold block mb-3">
+          Autoridade & Alta Performance
+        </span>
+        <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-brand-text">
+          Resultados construídos com <span class="text-gold-gradient">disciplina, foco e excelência.</span>
+        </h2>
+      </div>
+
+      <!-- Bloco de Números / Destaques -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-16 reveal">
+        <div class="bg-brand-bg border border-brand-gold/25 rounded-2xl p-8 text-center shadow-gold-sm">
+          <span class="font-heading font-extrabold text-4xl sm:text-5xl text-gold-gradient block mb-2">+500</span>
+          <p class="font-heading font-bold text-sm uppercase tracking-wider text-brand-text mb-1">Metas e Operações</p>
+          <p class="text-xs text-brand-muted">Concluídas com sucesso e segurança bancária</p>
+        </div>
+
+        <div class="bg-brand-bg border border-brand-gold/25 rounded-2xl p-8 text-center shadow-gold-sm">
+          <span class="font-heading font-extrabold text-4xl sm:text-5xl text-gold-gradient block mb-2">100%</span>
+          <p class="font-heading font-bold text-sm uppercase tracking-wider text-brand-text mb-1">Atendimento Consultivo</p>
+          <p class="text-xs text-brand-muted">Estratégia personalizada para cada cliente</p>
+        </div>
+
+        <div class="bg-brand-bg border border-brand-gold/25 rounded-2xl p-8 text-center shadow-gold-sm">
+          <div class="inline-flex items-center justify-center gap-2 mb-2">
+            <i data-lucide="trophy" class="w-9 h-9 text-brand-gold"></i>
+            <span class="font-heading font-extrabold text-3xl sm:text-4xl text-gold-gradient">PREMIADO</span>
+          </div>
+          <p class="font-heading font-bold text-sm uppercase tracking-wider text-brand-text mb-1">Time Comercial de Elite</p>
+          <p class="text-xs text-brand-muted">Reconhecimento constante em performance</p>
+        </div>
+      </div>
+
+      <!-- Espaços para Fotos Reais do Instagram (Bastidores, Equipe, Premiações) -->
+      <div class="mb-16 reveal">
+        <div class="flex items-center justify-between mb-6">
+          <h3 class="font-heading font-bold text-lg sm:text-xl text-brand-text flex items-center gap-2">
+            <i data-lucide="instagram" class="w-5 h-5 text-brand-gold"></i>
+            <span>Nossa Equipe e Bastidores</span>
+          </h3>
+          <a href="https://instagram.com/ahbjfinance" target="_blank" rel="noopener noreferrer" class="text-xs font-heading font-bold text-brand-gold hover:underline">
+            @ahbjfinance &rarr;
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-5">
+          <!-- Foto Instagram 1 -->
+          <div class="aspect-square rounded-xl bg-brand-bg border-2 border-dashed border-brand-gold/40 flex flex-col items-center justify-center p-5 text-center overflow-hidden relative">
+            <!-- <img src="insta-1.jpg" alt="Time AHBJ" class="w-full h-full object-cover" /> -->
+            <i data-lucide="image" class="w-7 h-7 text-brand-gold mb-2"></i>
+            <span class="font-heading font-bold text-xs text-brand-gold uppercase">Foto Instagram 01 (1:1)</span>
+            <p class="text-[11px] text-brand-muted mt-1">Ex: Foto do time comercial / escritório</p>
+          </div>
+
+          <!-- Foto Instagram 2 -->
+          <div class="aspect-square rounded-xl bg-brand-bg border-2 border-dashed border-brand-gold/40 flex flex-col items-center justify-center p-5 text-center overflow-hidden relative">
+            <!-- <img src="insta-2.jpg" alt="Premiação AHBJ" class="w-full h-full object-cover" /> -->
+            <i data-lucide="image" class="w-7 h-7 text-brand-gold mb-2"></i>
+            <span class="font-heading font-bold text-xs text-brand-gold uppercase">Foto Instagram 02 (1:1)</span>
+            <p class="text-[11px] text-brand-muted mt-1">Ex: Foto de premiação / 1º Lugar Ranking</p>
+          </div>
+
+          <!-- Foto Instagram 3 -->
+          <div class="aspect-square rounded-xl bg-brand-bg border-2 border-dashed border-brand-gold/40 flex flex-col items-center justify-center p-5 text-center overflow-hidden relative">
+            <!-- <img src="insta-3.jpg" alt="Resultados AHBJ" class="w-full h-full object-cover" /> -->
+            <i data-lucide="image" class="w-7 h-7 text-brand-gold mb-2"></i>
+            <span class="font-heading font-bold text-xs text-brand-gold uppercase">Foto Instagram 03 (1:1)</span>
+            <p class="text-[11px] text-brand-muted mt-1">Ex: Foto de evento / reunião de negócios</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Depoimentos de Clientes -->
+      <div id="depoimentos" class="grid md:grid-cols-2 gap-6 mb-16 reveal">
+        <!-- Depoimento 1 -->
+        <div class="bg-brand-bg border border-brand-gold/20 rounded-2xl p-7 relative">
+          <div class="flex items-center gap-1 text-brand-gold mb-4">
+            <i data-lucide="star" class="w-4 h-4 fill-brand-gold"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-brand-gold"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-brand-gold"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-brand-gold"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-brand-gold"></i>
+          </div>
+          <p class="text-brand-text text-sm sm:text-base italic leading-relaxed mb-5">
+            "Atendimento impecável do início ao fim. Conseguiram estruturar o crédito que eu precisava muito mais rápido do que no meu próprio banco."
+          </p>
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full bg-brand-card border border-brand-gold/40 flex items-center justify-center font-heading font-bold text-brand-gold text-sm">
+              CV
+            </div>
+            <div>
+              <p class="font-heading font-bold text-sm text-brand-text">Cliente Verificado</p>
+              <p class="text-xs text-brand-gold flex items-center gap-1">
+                <i data-lucide="badge-check" class="w-3.5 h-3.5"></i> Operação Concluída
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Depoimento 2 -->
+        <div class="bg-brand-bg border border-brand-gold/20 rounded-2xl p-7 relative">
+          <div class="flex items-center gap-1 text-brand-gold mb-4">
+            <i data-lucide="star" class="w-4 h-4 fill-brand-gold"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-brand-gold"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-brand-gold"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-brand-gold"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-brand-gold"></i>
+          </div>
+          <p class="text-brand-text text-sm sm:text-base italic leading-relaxed mb-5">
+            "Equipe extremamente preparada e transparente. Passam muita segurança em cada etapa da negociação."
+          </p>
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full bg-brand-card border border-brand-gold/40 flex items-center justify-center font-heading font-bold text-brand-gold text-sm">
+              CV
+            </div>
+            <div>
+              <p class="font-heading font-bold text-sm text-brand-text">Cliente Verificado</p>
+              <p class="text-xs text-brand-gold flex items-center gap-1">
+                <i data-lucide="badge-check" class="w-3.5 h-3.5"></i> Operação Concluída
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Banner Final de Chamada (Conversão) -->
+      <div class="reveal rounded-3xl bg-gradient-to-r from-brand-card via-[#223F2C] to-brand-card border border-brand-gold/40 p-8 sm:p-12 text-center shadow-gold-glow relative overflow-hidden">
+        <div class="relative z-10 max-w-2xl mx-auto">
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-brand-text mb-4">
+            Pronto para dar o próximo passo na sua <span class="text-gold-gradient">vida financeira?</span>
+          </h2>
+          <p class="text-brand-muted text-sm sm:text-base mb-8">
+            Clique no botão abaixo e fale diretamente com a equipe da AHBJ no WhatsApp.
+          </p>
+          <a href="https://wa.me/5521999999999?text=Ol%C3%A1!%20Estou%20pronto%20para%20iniciar%20meu%20atendimento%20exclusivo%20com%20a%20AHBJ."
+             target="_blank"
+             rel="noopener noreferrer"
+             class="bg-gold-gradient text-brand-bg font-heading font-extrabold text-sm sm:text-base uppercase tracking-wider px-8 py-4 rounded-xl shadow-gold-glow hover:-translate-y-0.5 transition-all duration-300 inline-flex items-center justify-center gap-3">
+            <i data-lucide="message-circle" class="w-5 h-5 stroke-[2.5]"></i>
+            <span>Iniciar atendimento exclusivo</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== RODAPÉ (FOOTER) ==================== -->
+  <footer id="contato" class="bg-[#0C1810] pt-16 pb-8 border-t border-brand-gold/20">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-12 border-b border-brand-gold/15">
+        
+        <!-- Coluna 1: Marca -->
+        <div>
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 rounded-full bg-brand-card border border-brand-gold/50 flex items-center justify-center text-brand-gold font-heading font-extrabold text-sm">
+              III
+            </div>
+            <div>
+              <span class="font-heading font-extrabold text-lg text-brand-text block leading-none">AHBJ</span>
+              <span class="text-[10px] uppercase tracking-[0.2em] text-brand-gold font-semibold">Soluções Financeira</span>
+            </div>
+          </div>
+          <p class="text-sm text-brand-muted leading-relaxed">
+            Especialistas em soluções bancárias, expansão de crédito e estrutura financeira com atendimento exclusivo.
+          </p>
+        </div>
+
+        <!-- Coluna 2: Atendimento e Horários -->
+        <div>
+          <h4 class="font-heading font-bold text-sm uppercase tracking-wider text-brand-gold mb-4">
+            Atendimento e Horários
+          </h4>
+          <ul class="space-y-3 text-sm text-brand-muted">
+            <li class="flex items-start gap-2.5">
+              <i data-lucide="clock" class="w-4 h-4 text-brand-gold shrink-0 mt-0.5"></i>
+              <span>Segunda a Sexta, das 09h às 18h</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <i data-lucide="phone" class="w-4 h-4 text-brand-gold shrink-0"></i>
+              <a href="https://wa.me/5521999999999" target="_blank" rel="noopener noreferrer" class="hover:text-brand-gold transition-colors">
+                (21) 99999-9999
+              </a>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <i data-lucide="instagram" class="w-4 h-4 text-brand-gold shrink-0"></i>
+              <a href="https://instagram.com/ahbjfinance" target="_blank" rel="noopener noreferrer" class="hover:text-brand-gold transition-colors">
+                @ahbjfinance
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Coluna 3: Localização -->
+        <div>
+          <h4 class="font-heading font-bold text-sm uppercase tracking-wider text-brand-gold mb-4">
+            Localização
+          </h4>
+          <div class="flex items-start gap-2.5 text-sm text-brand-muted">
+            <i data-lucide="map-pin" class="w-4 h-4 text-brand-gold shrink-0 mt-1"></i>
+            <p class="leading-relaxed">
+              <!-- SUBSTITUA PELO ENDEREÇO EXATO DO CLIENTE -->
+              Rua Exemplo, nº 100 — Sala 501<br />
+              Centro, Rio de Janeiro — RJ<br />
+              CEP: 20000-000
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Barra Inferior -->
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-brand-muted/70 text-center sm:text-left">
+        <p>&copy; 2026 AHBJ Soluções Financeira. Todos os direitos reservados.</p>
+        <p>Atendimento consultivo sujeito à análise de crédito.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== BOTÃO FLUTUANTE WHATSAPP ==================== -->
+  <a href="https://wa.me/5521999999999?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20AHBJ%20Solu%C3%A7%C3%B5es%20Financeira%20e%20gostaria%20de%20um%20atendimento."
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="Falar no WhatsApp"
+     class="fixed bottom-5 right-5 z-50 w-14 h-14 rounded-full bg-brand-whatsapp hover:bg-brand-whatsappDark text-white flex items-center justify-center shadow-lg transition-transform duration-300 hover:scale-110 whatsapp-pulse">
+    <!-- Ícone SVG oficial do WhatsApp para máxima nitidez -->
+    <svg class="w-7 h-7 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm.029 18.88c-1.161 0-2.305-.292-3.318-.844l-3.677.964.984-3.595c-.607-1.052-.927-2.246-.926-3.468.001-3.825 3.113-6.937 6.937-6.937 1.856.001 3.598.723 4.907 2.034 1.31 1.311 2.031 3.054 2.03 4.908-.001 3.825-3.113 6.938-6.937 6.938z"/>
+    </svg>
+  </a>
+
+  <!-- ==================== SCRIPTS ==================== -->
+  <script>
+    // Inicializa ícones Lucide
+    lucide.createIcons();
+
+    // Animação suave ao rolar a página (IntersectionObserver)
+    document.addEventListener('DOMContentLoaded', () => {
+      const reveals = document.querySelectorAll('.reveal');
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('active');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, {
+        threshold: 0.12,
+        rootMargin: '0px 0px -40px 0px'
+      });
+
+      reveals.forEach((el) => observer.observe(el));
+    });
+  </script>
+</body>
+</html>
